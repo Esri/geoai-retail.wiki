@@ -1,0 +1,1 @@
+GeoAI-Retail strives to streamline the process of using ArcGIS as an integral part of performing retail forecasting and analysis using a customer centric approach tightly integrating methods and technologies of the Geographic and Artificial Intelligence disciplines.
